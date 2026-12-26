@@ -1,92 +1,54 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WearRight 技术支持</title>
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WearRight · 技术支持</title>
+<meta name="description" content="WearRight 的选城与定位、怕冷程度、旅行行李、家人、小组件、恢复购买及技术支持。"><link rel="canonical" href="https://shawnmade.github.io/wearright-pages/support.html">
 <style>
-*{box-sizing:border-box;margin:0;padding:0;}
-body{max-width:720px;margin:40px auto;padding:0 20px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#333;line-height:1.8;background:#fafafa;}
-.container{background:#fff;padding:40px 32px;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);}
-h1{font-size:28px;margin-bottom:28px;color:#0E0E10;}
-h2{font-size:18px;margin-top:32px;margin-bottom:8px;color:#C8541A;}
-p{margin:10px 0;}
-.faq{background:#F6F5F2;padding:18px 22px;border-radius:12px;margin:14px 0;}
-.q{font-weight:700;margin-bottom:8px;color:#0E0E10;}
-a{color:#C8541A;text-decoration:none;}
-a:hover{text-decoration:underline;}
-.contact{background:linear-gradient(135deg,#FEF3EE,#FEF8EE);padding:20px 24px;border-radius:12px;margin-top:32px;text-align:center;}
-.contact h2{margin-top:0;}
-.footer{margin-top:48px;padding-top:24px;border-top:1px solid #f0f0f0;font-size:13px;color:#999;text-align:center;}
-@media(max-width:640px){body{margin:20px auto;}.container{padding:24px 20px;}h1{font-size:24px;}}
-</style>
-</head>
-<body>
-<div class="container">
-<h1>WearRight 技术支持</h1>
+:root{color-scheme:light dark;--ink:#242423;--muted:#64645f;--accent:#a14113;--rule:#e6e4e0;--paper:#fff}
+@media(prefers-color-scheme:dark){:root{--ink:#f1efeb;--muted:#c1bcb5;--accent:#ffb58a;--rule:#484744;--paper:#1b1b1a}}
+body{max-width:44rem;margin:auto;padding:clamp(1.25rem,5vw,3rem) clamp(1.25rem,4vw,2rem) 4rem;background:var(--paper);color:var(--ink);font:1rem/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(1.68rem,5vw,2.1rem);margin:0 0 .35rem}
+.meta{color:var(--muted);font-size:.9rem;padding-bottom:1.2rem;border-bottom:1px solid var(--rule);margin-bottom:1.4rem}
+h2{font-size:1.3rem;margin:1.9rem 0 .65rem;color:var(--accent)}
+h3{font-size:1.07rem;margin:1.2rem 0 .3rem}
+p,ul,ol{margin:.55rem 0}
+li{margin:.4rem 0}
+ul,ol{padding-left:1.45rem}
+a{color:var(--accent);text-underline-offset:.2em}
+@media print{body{background:white;color:black}h1,h2,h3{break-after:avoid}h2,a,.meta{color:black}}
 
-<h2>常见问题</h2>
-
-<div class="faq">
-<div class="q">Q：什么是"最低体感温度"？</div>
-<p>WearRight 不是按"现在外面多少度"来推荐穿衣，而是按你今天在户外时会经历的最低温度来推荐。这样能确保你在最冷的时刻也不会冷。比如你傍晚6点出门时外面只有14度，即使中午有22度，WearRight 也会按14度来推荐。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：怎么设置户外时段？</div>
-<p>在新手引导或"我的"页面中，设置你每天大概在哪些时间段会在室外（比如上午出门、傍晚下班）。WearRight 会根据这些时段找到你真正会经历的最低温度。不同的人出门时间不同，推荐结果也会不同。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：推荐不准怎么办？</div>
-<p>在首页底部反馈"偏冷"或"偏热"，WearRight 会自动调整你的个人体感基准，越用越准。你也可以在"我的 → 编辑"里手动调整怕冷程度等设置。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：通勤和外出有什么区别？</div>
-<p>通勤模式会根据你的户外时段和室内温度来推荐，确保推荐的外套方便穿脱。外出模式按白天9点到晚上9点的最低温度推荐，适合周末出去玩的场景。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：换手机后数据还在吗？</div>
-<p>V1.0 数据存储在设备本地，换手机后需要重新设置（5分钟即可完成）。VIP购买记录可以通过"恢复购买"找回。未来版本会考虑支持 iCloud 同步。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：VIP是订阅吗？</div>
-<p>不是订阅。29.9元一次买断，永久使用，不会重复扣费。买完就是你的。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：支持安卓吗？</div>
-<p>V1.0 仅支持 iOS。安卓版本在规划中，预计后续推出。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：为什么需要定位权限？</div>
-<p>WearRight 需要知道你所在的位置才能获取当地的天气数据。位置信息仅用于天气查询，不会被存储或上传到我们的服务器。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：可以不开定位吗？</div>
-<p>可以。你可以在我的页面手动选择城市，但精度没有GPS定位高（GPS可以精确到区县，手动选择只能到市级）。</p>
-</div>
-
-<div class="faq">
-<div class="q">Q：覆盖哪些地区？</div>
-<p>WearRight 使用和风天气 API，支持中国 3000+ 市县区，覆盖全球 200+ 国家。如果你在小城镇或乡镇，开启 GPS 定位即可获取当地最近气象站的数据。</p>
-</div>
-
-<div class="contact">
-<h2>联系我们</h2>
-<p>有任何问题或建议，请邮件联系：</p>
-<p><a href="mailto:344370401@qq.com">344370401@qq.com</a></p>
-<p>我们会在 48 小时内回复。</p>
-</div>
-
-<div class="footer">
-© 2026 WearRight. All rights reserved.
-</div>
-</div>
-</body>
-</html>
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem;border-bottom:1px solid var(--rule);padding:0 0 1rem;margin:0 0 2rem;font-size:.92rem}footer{margin-top:2rem;border-top:1px solid var(--rule);padding-top:1rem}body{overflow-wrap:anywhere}h1{letter-spacing:-.03em}strong{font-weight:600}
+</style></head><body>
+<nav><strong>简体中文</strong><a lang="zh-Hant" href="v2.2.0/zh-Hant/support.html">繁體中文</a><a lang="en-US" href="v2.2.0/en-US/support.html">English</a><a lang="ja" href="v2.2.0/ja/support.html">日本語</a><a lang="es-MX" href="v2.2.0/es-MX/support.html">Español</a></nav><main><h1>WearRight · 技术支持</h1>
+<div class="meta">iPhone 版　·　2026 年 12 月 26 日核对</div>
+<p>从旧版帮助进入的朋友，请在「我的」里点个人资料旁的铅笔调整怕冷程度。现在无需每天在首页打卡。</p>
+<p><a href="https://shawnmade.github.io/wearright-pages/guide.html">四天行李清单示例、通勤和家人穿衣问答</a><br><a href="https://apps.apple.com/cn/app/id6762324509">在中国区 App Store 查看 WearRight</a></p>
+<h2>选城与定位</h2>
+<p>点今天页右上角的城市，直接输入地名或按国家、地区浏览。遇到同名城市，请加上州名，例如 Portland, ME。选定后全家共用，不需要定位。</p>
+<p>目录保存在手机上。找不到小镇时，回到全球搜索，输入地名后按搜索键向 Apple 查询。没网时仍可选城市，更新预报需要联网。</p>
+<p>点「今天」的城市可切换全家共用的天气地点。只在「我的」切换显示语言会保留成员、温标与行程，旅行目的地也不会随之改变。</p>
+<h2>体感温度与穿衣</h2>
+<p>天气卡显示气温，穿衣按出门时段内较冷的体感推荐。早晨出门、午后升温时，适合穿能脱下来的外层。点今天页的大温度数字可切换 °C 和 °F。</p>
+<p>在「我的」切到对应成员，点个人资料旁的铅笔调整「怕冷程度」。出门时间和室温在「出行与室内」里调整。通勤适合固定上班上学的日子，周末另选外出。</p>
+<h2>明天与七天预报</h2>
+<p>明天页只用两天都有预报的相同时段比较冷暖，穿衣卡则按各自出门时段计算。今天有些时段已过去，所以两个数字可能不同。</p>
+<p>全天的天气和出门时段可能不同。即使白天多云，回家时有雨也会提示带伞。出发前请再看逐时预报。</p>
+<p>普通版可看前三天穿搭。点「仅查看天气」可以单独看余下日期的天气。VIP 可看最多七天穿搭，缺少预报的日期不会编造建议。</p>
+<h2>家人与衣物库</h2>
+<p>添加家人和管理衣物库需要 VIP。点顶部加号，除自己外最多可添加五位家人。每人有自己的衣物库和冷热偏好。切换成员后，看顶部选中的名字再调整。</p>
+<p>先选择成员，再打开衣物库。取消勾选并保存，就不会再为这个人推荐该单品。点星标可优先考虑常穿款，天气不合适时仍会选别的。</p>
+<h2>旅行与行李清单</h2>
+<p>生成旅行规划和行李清单需要 VIP。在旅行里分别点出发地和目的地，两个地方都能手动选。更改路线不会改掉家庭城市。两地有温差时，看出发和回程的增减衣提示。</p>
+<p>先生成计划，再分享整张图或复制清单。斜线两边的衣物选一种就好，数量只计一次。标注 2～4 件时，出发时穿的那件也算在内。行程超出预报范围时，临近出发再生成一次。</p>
+<h2>提醒与小组件</h2>
+<p>在「我的」设置每日提醒时间。需要在系统设置中允许通知。</p>
+<p>VIP 可将本人穿衣建议添加到主屏幕或锁屏。更换城市或恢复购买后，打开一次 App 更新建议。</p>
+<p>购买前可以在「我的」预览小组件。长按主屏幕，点「编辑」并添加小组件。</p>
+<p>长按锁屏，点「自定」，轻点时间下方。</p>
+<p>搜索 WearRight，选好尺寸后添加。</p>
+<h2>购买与恢复</h2>
+<p>VIP 一次买断，不自动续费。价格以 App 内为准。</p>
+<p>交易暂未确认，请检查网络和购买时的 Apple 账户。已购用户请恢复购买，无需重买。</p>
+<h2>技术支持</h2>
+<p>请说明遇到问题的页面、iOS 版本和操作步骤。请勿发送密码、付款信息或精确位置。</p>
+<a href="mailto:344370401@qq.com">344370401@qq.com</a>
+</main><footer><a href="v2.2.0/zh-Hans/privacy.html">WearRight · 隐私政策</a></footer></body></html>
